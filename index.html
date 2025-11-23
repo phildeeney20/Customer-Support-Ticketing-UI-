@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Support Ticketing Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="modal-background-div" id="infoModal">
+      <div class="modal-dialog-div">
+        <p id="modalMessage">Information placeholder message.</p>
+        <button class="modal-close-btn" onclick="closeModal()">OK</button>
+      </div>
+    </div>
+
+    <div class="main-dashboard-div">
+      <div class="sidebar-div">
+        <div class="logo-div">HelpDesk 1.0</div>
+
+        <div
+          class="nav-link-div active"
+          onclick="showModal('Viewing the main Ticket Dashboard.')"
+        >
+          Dashboard
+        </div>
+
+        <div
+          class="nav-link-div"
+          onclick="showModal('Tickets assigned to me.')"
+        >
+          My Tickets
+        </div>
+
+        <div
+          class="nav-link-div"
+          onclick="showModal('Viewing all Unassigned tickets.')"
+        >
+          Unassigned (12)
+        </div>
+
+        <div class="nav-link-div" onclick="showModal('Viewing user reports.')">
+          Reports
+        </div>
+
+        <div class="nav-link-div" onclick="showModal('Creating a new ticket.')">
+          New Ticket
+        </div>
+      </div>
+
+      <div class="content-area-div">
+        <div class="page-header-div">
+          <h2>Ticket Overview</h2>
+          <div
+            class="action-buttons-div"
+            onclick="showModal('Searching for tickets...')"
+          >
+            <button class="modal-close-btn" style="background-color: #ff9800">
+              Search Tickets
+            </button>
+          </div>
+        </div>
+
+        <div class="status-cards-grid-div">
+          <div class="status-card-div card-new">
+            <div class="count-div">8</div>
+            <div class="label-div">New Tickets</div>
+          </div>
+
+          <div class="status-card-div card-pending">
+            <div class="count-div">24</div>
+            <div class="label-div">Pending Reply</div>
+          </div>
+
+          <div class="status-card-div card-closed">
+            <div class="count-div">451</div>
+            <div class="label-div">Tickets Closed This Month</div>
+          </div>
+        </div>
+
+        <div class="spacer"></div>
+
+        <div class="page-header-div" style="border-bottom: none">
+          <h3>Recent High Priority Tickets</h3>
+        </div>
+
+        <div class="ticket-list-div">
+          <div class="ticket-header-row-div">
+            <div class="col-id">ID</div>
+            <div class="col-subject">Subject</div>
+            <div class="col-status">Status</div>
+            <div class="col-priority">Priority</div>
+            <div class="col-date">Last Update</div>
+          </div>
+
+          <div
+            class="ticket-row-div"
+            onclick="showModal('Opening Ticket #4823 for details...')"
+          >
+            <div class="col-id" data-label="ID">4823</div>
+            <div class="col-subject">
+              Database access is failing after update
+            </div>
+            <div class="col-status" data-label="Status">
+              <div class="badge-div status-open">Open</div>
+            </div>
+            <div class="col-priority" data-label="Priority">
+              <div class="badge-div priority-high">High</div>
+            </div>
+            <div class="col-date" data-label="Last Update">2 hours ago</div>
+          </div>
+
+          <div
+            class="ticket-row-div"
+            onclick="showModal('Opening Ticket #4822 for details...')"
+          >
+            <div class="col-id" data-label="ID">4822</div>
+            <div class="col-subject">
+              User profile image upload keeps failing
+            </div>
+            <div class="col-status" data-label="Status">
+              <div class="badge-div status-in-progress">In Progress</div>
+            </div>
+            <div class="col-priority" data-label="Priority">
+              <div class="badge-div priority-medium">Medium</div>
+            </div>
+            <div class="col-date" data-label="Last Update">5 hours ago</div>
+          </div>
+
+          <div
+            class="ticket-row-div"
+            onclick="showModal('Opening Ticket #4819 for details...')"
+          >
+            <div class="col-id" data-label="ID">4819</div>
+            <div class="col-subject">Question about billing cycle dates</div>
+            <div class="col-status" data-label="Status">
+              <div class="badge-div status-resolved">Resolved</div>
+            </div>
+            <div class="col-priority" data-label="Priority">
+              <div class="badge-div priority-low">Low</div>
+            </div>
+            <div class="col-date" data-label="Last Update">Yesterday</div>
+          </div>
+
+          <div
+            class="ticket-row-div"
+            onclick="showModal('Opening Ticket #4815 for details...')"
+          >
+            <div class="col-id" data-label="ID">4815</div>
+            <div class="col-subject">Critical system performance drop</div>
+            <div class="col-status" data-label="Status">
+              <div class="badge-div status-open">Open</div>
+            </div>
+            <div class="col-priority" data-label="Priority">
+              <div class="badge-div priority-high">High</div>
+            </div>
+            <div class="col-date" data-label="Last Update">2 days ago</div>
+          </div>
+        </div>
+
+        <div class="dashboard-footer-div">
+          Support Dashboard created using basic HTML/CSS divs only.
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
